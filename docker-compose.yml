@@ -1,0 +1,17 @@
+services:
+  faceswap:
+    build: .
+    container_name: faceswap_diplom
+
+    ports:
+      - "8501:8501"
+
+    volumes:
+      - ./:/app
+      - ./weights:/app/weights
+      - ./weights/insightface:/app/weights/insightface
+      
+    environment:
+      - INSIGHTFACE_HOME=/app/weights/insightface
+
+    gpus: all

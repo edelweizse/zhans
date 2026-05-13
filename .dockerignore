@@ -1,0 +1,14 @@
+inputs/
+outputs/
+insightface_models/
+__pycache__/
+*.mp4
+*.mov
+*.avi
+*.mkv
+*.onnx
+*.pth
+*.pt
+*.zip
+*.7z
+.git/
